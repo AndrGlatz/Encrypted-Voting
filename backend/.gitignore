@@ -1,0 +1,14 @@
+node_modules
+.env
+.env.local
+coverage
+coverage.json
+typechain-types
+artifacts
+cache
+deployments
+fhevmTemp
+types
+dist
+*.log
+
